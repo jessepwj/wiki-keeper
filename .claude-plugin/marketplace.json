@@ -1,0 +1,30 @@
+{
+  "name": "wiki-keeper-marketplace",
+  "owner": {
+    "name": "Pan Wenjie",
+    "url": "https://github.com/jessepwj"
+  },
+  "metadata": {
+    "description": "wiki-keeper: an agent skill that keeps a knowledge base self-maintaining",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "wiki-keeper",
+      "source": {
+        "source": "github",
+        "repo": "jessepwj/wiki-keeper",
+        "ref": "main"
+      },
+      "description": "Interview-driven setup, recurring update lanes, compensation-window scheduling, and privacy boundaries first. For Claude Code and Codex; designed for Obsidian / LLM-wiki vaults.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pan Wenjie",
+        "url": "https://github.com/jessepwj"
+      },
+      "homepage": "https://github.com/jessepwj/wiki-keeper",
+      "repository": "https://github.com/jessepwj/wiki-keeper",
+      "license": "MIT"
+    }
+  ]
+}

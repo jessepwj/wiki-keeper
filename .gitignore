@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Local agent / vault artifacts that must never be published
+# (conversation logs and raw sources can contain secrets and client data)
+.raw/
+*.local.*
+*.secret
+.env
+.env.*
+secrets/
+automation-state-local/

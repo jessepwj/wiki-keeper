@@ -1,0 +1,26 @@
+{
+  "name": "wiki-keeper",
+  "version": "1.0.0",
+  "description": "An agent skill that turns a knowledge base into a self-maintaining system. Interview-driven setup, recurring update lanes, compensation-window scheduling, and privacy boundaries first. For Claude Code and Codex; designed for Obsidian / LLM-wiki vaults.",
+  "author": {
+    "name": "Pan Wenjie",
+    "url": "https://github.com/jessepwj"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/jessepwj/wiki-keeper",
+  "repository": "https://github.com/jessepwj/wiki-keeper",
+  "keywords": [
+    "knowledge-base",
+    "second-brain",
+    "obsidian",
+    "llm-wiki",
+    "automation",
+    "skill",
+    "claude-code",
+    "codex",
+    "agent",
+    "scheduler",
+    "maintenance",
+    "pkm"
+  ]
+}

@@ -1,0 +1,24 @@
+name: Feature request / new lane
+description: Propose a new maintenance lane, scheduler template, or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What maintenance problem does this solve?
+      description: Describe the recurring upkeep this would automate.
+    validations:
+      required: true
+  - type: textarea
+    id: lane
+    attributes:
+      label: Proposed lane / change
+      description: |
+        If proposing a lane, sketch it: purpose, schedule, inputs, outputs, and hard rules.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Privacy / safety boundaries
+      description: Forbidden sources, confirmation gates, private-vs-public concerns.

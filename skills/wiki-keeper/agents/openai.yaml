@@ -1,0 +1,4 @@
+interface:
+  display_name: "wiki-keeper"
+  short_description: "Design and maintain automated knowledge-base update workflows"
+  default_prompt: "Use $wiki-keeper to confirm my vault root, operating system/runtime, allowed and forbidden sources, and notification boundary, then propose a starter bundle for automated knowledge-base updates."

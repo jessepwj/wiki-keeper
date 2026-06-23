@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  markdown-lint:
+    name: Markdown lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint markdown
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: |
+            **/*.md
+            !**/CHANGELOG.md
+
+  python-compile:
+    name: Python compile check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Byte-compile example scripts
+        run: |
+          python -m py_compile examples/lanes/*.py
+
+  skill-shape:
+    name: Skill structure check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assert skill files exist
+        run: |
+          test -f skills/wiki-keeper/SKILL.md
+          test -d skills/wiki-keeper/references
+          test -f skills/wiki-keeper/agents/openai.yaml
+      - name: Assert no private leakage markers
+        run: |
+          ! grep -rIlE 'C:\\\\Users|/Users/[a-z]+/|sk-[A-Za-z0-9]{20}' skills/ examples/

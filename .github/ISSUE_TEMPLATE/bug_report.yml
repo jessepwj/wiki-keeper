@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in the skill or examples behaves incorrectly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please do **not** paste private vault content, paths, or secrets.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did the agent / script do, and what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where?
+      options:
+        - Skill (SKILL.md / references)
+        - Example lane script
+        - Scheduler template
+        - Docs
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Agent / runtime
+      placeholder: "Claude Code 1.x / Codex / other"
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "macOS 15 / Windows 11 / Ubuntu 24.04"
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The prompt you used (redacted) and what followed.
