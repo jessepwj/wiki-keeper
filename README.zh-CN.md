@@ -8,7 +8,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-skill-8B5CF6)](https://code.claude.com/docs/en/skills)
-[![Codex](https://img.shields.io/badge/Codex-compatible-10a37f)](#安装)
+[![Codex](https://img.shields.io/badge/Codex-compatible-10a37f)](#快速开始)
 [![为 Obsidian / LLM wiki 而生](https://img.shields.io/badge/Obsidian-LLM_wiki-7C3AED)](#它维护什么)
 [![欢迎 PR](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
